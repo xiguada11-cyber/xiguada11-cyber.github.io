@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:48:01.719Z",
+  "generatedAt": "2026-11-30T06:59:20.145Z",
   "selectionThreshold": 82,
   "scoreWeights": {
     "referenceValueScore": 0.35,
@@ -300,6 +300,34 @@
       ],
       "selectionStatus": "watch",
       "harvestedAt": "2026-11-17T17:27:42.428Z"
+    },
+    {
+      "id": "feed-798ce7742227",
+      "title": "Shu Brocade Culture Museum / ARCHSTUDIO",
+      "sourceName": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1188820/shu-brocade-culture-museum-archstudio",
+      "contentType": "空间案例",
+      "publishedAt": "2026-11-30",
+      "summary": "Chengdu, historically known as the \"City of Brocade,\" has a rich heritage of...",
+      "whyItMatters": "适合参考旧空间、地方记忆与新功能之间的转换方式。",
+      "useFor": [
+        "博物馆",
+        "城市更新",
+        "展陈策划"
+      ],
+      "relevanceScore": 82,
+      "referenceValueScore": 92,
+      "sourceQualityScore": 88,
+      "freshnessScore": 95,
+      "score": 88.7,
+      "matches": [
+        "exhibition",
+        "museum",
+        "cultural",
+        "heritage"
+      ],
+      "selectionStatus": "watch",
+      "harvestedAt": "2026-11-30T06:59:18.271Z"
     },
     {
       "id": "candidate-runway-gen45",
@@ -994,32 +1022,6 @@
         "exhibition",
         "museum",
         "renovation"
-      ],
-      "selectionStatus": "watch",
-      "harvestedAt": "2026-09-03T14:13:59.399Z"
-    },
-    {
-      "id": "feed-6c8d32bdda85",
-      "title": "Suzhou Museum of Contemporary Art Opens as BIG's First Completed Art Museum",
-      "sourceName": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/1184463/suzhou-museum-of-contemporary-art-opens-as-bigs-first-completed-art-museum",
-      "contentType": "空间案例",
-      "publishedAt": "2026-09-03",
-      "summary": "The Suzhou Museum of Contemporary Art is now officially open to the public o...",
-      "whyItMatters": "适合拆解展线、展品说明和空间节奏之间的关系。",
-      "useFor": [
-        "博物馆",
-        "展陈策划"
-      ],
-      "relevanceScore": 73,
-      "referenceValueScore": 84,
-      "sourceQualityScore": 88,
-      "freshnessScore": 95,
-      "score": 83.2,
-      "matches": [
-        "exhibition",
-        "museum",
-        "pavilion"
       ],
       "selectionStatus": "watch",
       "harvestedAt": "2026-09-03T14:13:59.399Z"
