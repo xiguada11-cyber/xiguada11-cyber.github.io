@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:16:25.085Z",
+  "generatedAt": "2026-12-09T10:19:49.526Z",
   "selectionThreshold": 82,
   "scoreWeights": {
     "referenceValueScore": 0.35,
@@ -641,6 +641,32 @@
       "harvestedAt": "2026-11-25T07:37:36.579Z"
     },
     {
+      "id": "feed-0226842c03cb",
+      "title": "Spazio Leone replicates Venetian gallery in London for exhibition of saws",
+      "sourceName": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
+      "contentType": "行业文章",
+      "publishedAt": "2026-12-09",
+      "summary": "Collectible design gallery Spazio Leone and Jasper Morrison Studio have unve...",
+      "whyItMatters": "适合观察互动、停留点和镜头化空间如何服务叙事。",
+      "useFor": [
+        "沉浸式体验",
+        "展陈策划"
+      ],
+      "relevanceScore": 73,
+      "referenceValueScore": 84,
+      "sourceQualityScore": 90,
+      "freshnessScore": 95,
+      "score": 83.5,
+      "matches": [
+        "exhibition",
+        "gallery",
+        "installation"
+      ],
+      "selectionStatus": "watch",
+      "harvestedAt": "2026-12-09T10:19:47.709Z"
+    },
+    {
       "id": "feed-ed739e09de2d",
       "title": "Gabonsa Pavilion / Hochschule Kaiserslautern University of Applied Sciences",
       "sourceName": "ArchDaily",
@@ -999,31 +1025,6 @@
       ],
       "selectionStatus": "watch",
       "harvestedAt": "2026-08-31T15:57:32.841Z"
-    },
-    {
-      "id": "feed-605bbddb3307",
-      "title": "Skin the Architect",
-      "sourceName": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/1184322/skin-the-architect",
-      "contentType": "空间案例",
-      "publishedAt": "2026-09-01",
-      "summary": "SKIN THE ARCHITECT is an interactive installation by LAIDA - the Latvian Arc...",
-      "whyItMatters": "适合观察互动、停留点和镜头化空间如何服务叙事。",
-      "useFor": [
-        "沉浸式体验"
-      ],
-      "relevanceScore": 73,
-      "referenceValueScore": 84,
-      "sourceQualityScore": 88,
-      "freshnessScore": 95,
-      "score": 83.2,
-      "matches": [
-        "installation",
-        "biennale",
-        "interactive"
-      ],
-      "selectionStatus": "watch",
-      "harvestedAt": "2026-09-02T03:35:00.185Z"
     }
   ]
 }
