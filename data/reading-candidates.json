@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:36:37.855Z",
+  "generatedAt": "2026-12-10T19:20:40.442Z",
   "selectionThreshold": 82,
   "scoreWeights": {
     "referenceValueScore": 0.35,
@@ -354,6 +354,34 @@
       ],
       "selectionStatus": "watch",
       "harvestedAt": "2026-12-04T00:18:55.061Z"
+    },
+    {
+      "id": "feed-20338296bf9b",
+      "title": "Museums Beyond Urban Centers: Memory, Craft, and Local Life",
+      "sourceName": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1189934/museums-beyond-urban-centers-memory-craft-and-local-life",
+      "contentType": "空间案例",
+      "publishedAt": "2026-12-10",
+      "summary": "Museums are valued as institutions dedicated to the preservation and exhibit...",
+      "whyItMatters": "适合参考旧空间、地方记忆与新功能之间的转换方式。",
+      "useFor": [
+        "博物馆",
+        "城市更新",
+        "展陈策划"
+      ],
+      "relevanceScore": 82,
+      "referenceValueScore": 92,
+      "sourceQualityScore": 88,
+      "freshnessScore": 95,
+      "score": 88.7,
+      "matches": [
+        "exhibition",
+        "museum",
+        "cultural",
+        "heritage"
+      ],
+      "selectionStatus": "watch",
+      "harvestedAt": "2026-12-10T19:20:39.588Z"
     },
     {
       "id": "candidate-runway-gen45",
@@ -999,32 +1027,6 @@
       ],
       "selectionStatus": "watch",
       "harvestedAt": "2026-08-27T20:12:04.835Z"
-    },
-    {
-      "id": "feed-929e29b73acd",
-      "title": "M+ Hong Kong Exhibition Traces Herzog & de Meuron's Design Process Across China",
-      "sourceName": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/1184216/m-plus-hong-kong-exhibition-traces-herzog-and-de-meurons-design-process-across-china",
-      "contentType": "空间案例",
-      "publishedAt": "2026-08-31",
-      "summary": "An exhibition tracing the vision behind Herzog & de Meuron 's ten selected p...",
-      "whyItMatters": "适合拆解展线、展品说明和空间节奏之间的关系。",
-      "useFor": [
-        "博物馆",
-        "展陈策划"
-      ],
-      "relevanceScore": 73,
-      "referenceValueScore": 84,
-      "sourceQualityScore": 88,
-      "freshnessScore": 95,
-      "score": 83.2,
-      "matches": [
-        "exhibition",
-        "museum",
-        "cultural"
-      ],
-      "selectionStatus": "watch",
-      "harvestedAt": "2026-08-31T15:57:32.841Z"
     }
   ]
 }
