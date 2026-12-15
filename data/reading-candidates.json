@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:05:32.642Z",
+  "generatedAt": "2026-12-15T18:54:36.017Z",
   "selectionThreshold": 82,
   "scoreWeights": {
     "referenceValueScore": 0.35,
@@ -382,6 +382,33 @@
       ],
       "selectionStatus": "watch",
       "harvestedAt": "2026-12-10T19:20:39.588Z"
+    },
+    {
+      "id": "feed-d0389e4a30ba",
+      "title": "Marina Tabassum to Curate Uzbekistan's Pavilion on the Mountain Landscape of Zaamin at the 2027 Venice Biennale",
+      "sourceName": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190262/marina-tabassum-to-curate-uzbekistans-pavilion-on-the-mountain-landscape-of-zaamin-at-the-2027-venice-biennale",
+      "contentType": "空间案例",
+      "publishedAt": "2026-12-15",
+      "summary": "The Uzbekistan Art and Culture Development Foundation (ACDF) has announced M...",
+      "whyItMatters": "适合参考旧空间、地方记忆与新功能之间的转换方式。",
+      "useFor": [
+        "城市更新",
+        "展陈策划"
+      ],
+      "relevanceScore": 82,
+      "referenceValueScore": 92,
+      "sourceQualityScore": 88,
+      "freshnessScore": 95,
+      "score": 88.7,
+      "matches": [
+        "exhibition",
+        "pavilion",
+        "biennale",
+        "heritage"
+      ],
+      "selectionStatus": "watch",
+      "harvestedAt": "2026-12-15T18:54:34.685Z"
     },
     {
       "id": "candidate-runway-gen45",
@@ -1001,32 +1028,6 @@
       ],
       "selectionStatus": "watch",
       "harvestedAt": "2026-08-25T12:51:45.317Z"
-    },
-    {
-      "id": "feed-1e8c73615cb2",
-      "title": "The Opening of Powerhouse Parramatta and a New Open-Source App for Geolocated Reports: This Week’s Review",
-      "sourceName": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/1184043/the-opening-of-powerhouse-parramatta-and-an-new-open-source-app-for-geolocated-reports-this-weeks-review",
-      "contentType": "空间案例",
-      "publishedAt": "2026-08-27",
-      "summary": "This week's news focused on how architecture engages with what already exist...",
-      "whyItMatters": "适合拆解展线、展品说明和空间节奏之间的关系。",
-      "useFor": [
-        "博物馆",
-        "展陈策划"
-      ],
-      "relevanceScore": 73,
-      "referenceValueScore": 84,
-      "sourceQualityScore": 88,
-      "freshnessScore": 95,
-      "score": 83.2,
-      "matches": [
-        "exhibition",
-        "museum",
-        "cultural"
-      ],
-      "selectionStatus": "watch",
-      "harvestedAt": "2026-08-27T20:12:04.835Z"
     }
   ]
 }
