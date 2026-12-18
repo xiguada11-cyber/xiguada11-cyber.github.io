@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:31:41.139Z",
+  "generatedAt": "2026-12-18T14:46:36.153Z",
   "selectionThreshold": 82,
   "scoreWeights": {
     "referenceValueScore": 0.35,
@@ -46,6 +46,34 @@
       "freshnessScore": 90,
       "score": 92.8,
       "selectionStatus": "selected"
+    },
+    {
+      "id": "feed-d3ba4bbf4434",
+      "title": "Brazil in Focus: This Month in Architecture, Cultural Heritage and Climate Resilience",
+      "sourceName": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190541/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience",
+      "contentType": "空间案例",
+      "publishedAt": "2026-12-18",
+      "summary": "The relationship between architecture and its surrounding context runs throu...",
+      "whyItMatters": "适合参考旧空间、地方记忆与新功能之间的转换方式。",
+      "useFor": [
+        "城市更新",
+        "展陈策划"
+      ],
+      "relevanceScore": 91,
+      "referenceValueScore": 96,
+      "sourceQualityScore": 88,
+      "freshnessScore": 95,
+      "score": 92.8,
+      "matches": [
+        "exhibition",
+        "pavilion",
+        "biennale",
+        "cultural",
+        "heritage"
+      ],
+      "selectionStatus": "watch",
+      "harvestedAt": "2026-12-18T14:46:33.825Z"
     },
     {
       "id": "candidate-teamlab-kyoto",
@@ -1002,32 +1030,6 @@
       ],
       "selectionStatus": "watch",
       "harvestedAt": "2026-08-25T01:23:02.268Z"
-    },
-    {
-      "id": "feed-2c9ed0cead71",
-      "title": "OMA/AMO and OPEN Architecture Design Opening Exhibitions for Powerhouse Parramatta in Sydney, Australia",
-      "sourceName": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/1183902/oma-amo-and-open-architecture-design-opening-exhibitions-for-powerhouse-parramatta-in-sydney-australia",
-      "contentType": "空间案例",
-      "publishedAt": "2026-08-25",
-      "summary": "Powerhouse Parramatta , a new museum and cultural institution on the banks o...",
-      "whyItMatters": "适合拆解展线、展品说明和空间节奏之间的关系。",
-      "useFor": [
-        "博物馆",
-        "展陈策划"
-      ],
-      "relevanceScore": 73,
-      "referenceValueScore": 84,
-      "sourceQualityScore": 88,
-      "freshnessScore": 95,
-      "score": 83.2,
-      "matches": [
-        "exhibition",
-        "museum",
-        "cultural"
-      ],
-      "selectionStatus": "watch",
-      "harvestedAt": "2026-08-25T12:51:45.317Z"
     }
   ]
 }

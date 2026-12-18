@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:31:41.139Z",
+  "generatedAt": "2026-12-18T14:46:36.153Z",
   "weekOf": "2026-12-18",
   "selectionPolicy": "Only content that can support exhibition projects, curatorial work, spatial design, digital experience, or high-match bidding enters this file.",
   "threshold": 82,
@@ -23,6 +23,34 @@
       "sourceQualityScore": 88,
       "freshnessScore": 90,
       "score": 92.8,
+      "status": "selected"
+    },
+    {
+      "id": "feed-d3ba4bbf4434",
+      "title": "Brazil in Focus: This Month in Architecture, Cultural Heritage and Climate Resilience",
+      "sourceName": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190541/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience",
+      "contentType": "空间案例",
+      "publishedAt": "2026-12-18",
+      "summary": "The relationship between architecture and its surrounding context runs throu...",
+      "whyItMatters": "适合参考旧空间、地方记忆与新功能之间的转换方式。",
+      "useFor": [
+        "城市更新",
+        "展陈策划"
+      ],
+      "relevanceScore": 91,
+      "referenceValueScore": 96,
+      "sourceQualityScore": 88,
+      "freshnessScore": 95,
+      "score": 92.8,
+      "matches": [
+        "exhibition",
+        "pavilion",
+        "biennale",
+        "cultural",
+        "heritage"
+      ],
+      "harvestedAt": "2026-12-18T14:46:33.825Z",
       "status": "selected"
     },
     {
@@ -168,33 +196,6 @@
         "renovation"
       ],
       "harvestedAt": "2026-10-06T14:52:01.982Z",
-      "status": "selected"
-    },
-    {
-      "id": "feed-4def20549746",
-      "title": "Jingzhou City Wall Archaeological Site Exhibition Pavilion / Qing Studio",
-      "sourceName": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/1038713/jingzhou-city-wall-archaeological-site-exhibition-pavilion-qing-studio",
-      "contentType": "空间案例",
-      "publishedAt": "2026-10-09",
-      "summary": "A Millennium Cross-Section on a Living Street — This project originates from...",
-      "whyItMatters": "适合参考旧空间、地方记忆与新功能之间的转换方式。",
-      "useFor": [
-        "城市更新",
-        "展陈策划"
-      ],
-      "relevanceScore": 82,
-      "referenceValueScore": 92,
-      "sourceQualityScore": 88,
-      "freshnessScore": 95,
-      "score": 88.7,
-      "matches": [
-        "exhibition",
-        "pavilion",
-        "cultural",
-        "heritage"
-      ],
-      "harvestedAt": "2026-10-09T15:04:16.917Z",
       "status": "selected"
     }
   ]
