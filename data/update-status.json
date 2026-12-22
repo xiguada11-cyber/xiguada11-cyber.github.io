@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:57:06.581Z",
+  "generatedAt": "2026-12-22T15:38:31.740Z",
   "sourcePolicy": "Use official pages, professional media, RSS/API feeds where available, and manually verified public sources. Do not publish raw harvested content before scoring.",
   "readingPolicy": {
     "positioning": "个人展陈项目助手 + 高价值行业内容精选",
@@ -14,12 +14,12 @@
   "channels": {
     "readingSelected": {
       "items": 8,
-      "lastVerifiedAt": "2026-12-22T05:57:06.579Z",
+      "lastVerifiedAt": "2026-12-22T15:38:31.739Z",
       "latestPublishedAt": "2026-12-18"
     },
     "readingCandidates": {
       "items": 40,
-      "lastVerifiedAt": "2026-12-22T05:57:06.579Z",
+      "lastVerifiedAt": "2026-12-22T15:38:31.738Z",
       "latestPublishedAt": "2026-12-18"
     },
     "bidding": {
